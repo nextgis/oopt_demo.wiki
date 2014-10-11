@@ -14,6 +14,16 @@ Demo to be shown on the 40' touch-screens at the exibition.
 
 Data structure
 
+<pre>
 1041 (oopt-id)
 |
-+--\photos
++--photo
+|  |
+|  +--1.jpg
+|  +--2.jpg
+|
++--\video
+|  |
+|  +--1.mov
+|  +--2.mov
+</pre>
