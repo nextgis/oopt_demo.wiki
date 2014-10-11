@@ -1,4 +1,8 @@
+**Where**
+
 Demo to be shown on the 40' touch-screens at the exibition.
+
+**Functionality**
 
 1. A globe zoomed it to Russia
 2. Zoom in, zoom out, rotate etc. (touch support built-in in Cesium)
@@ -8,11 +12,11 @@ Demo to be shown on the 40' touch-screens at the exibition.
 5. I - shows window with plain text
 6. Camera - shows lightbox with listable photos (with descriptions)
 7. Videocamera - shows lightbox with video (autostart)
-8. Globe - opens up a browser
+8. Globe - opens up a browser with the official website.
 9. Home button in a upper right corner - resets everything to default
 10. App should reset to initial state after 1 min of inactivity
 
-Data structure
+**Data structure**
 
 <pre>
 1041 (oopt-id)
@@ -27,3 +31,8 @@ Data structure
 |  +--1.mov
 |  +--2.mov
 </pre>
+
+**Questions**
+
+* How to store official link? Embed in GeoJSON?
+* How to store short info? Separate text/html file in data structure?
