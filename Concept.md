@@ -26,7 +26,7 @@ Demo to be shown on the 40' touch-screens at the exibition.
 |  +--1.jpg
 |  +--2.jpg
 |
-+--\video
++--video
 |  |
 |  +--1.mov
 |  +--2.mov
